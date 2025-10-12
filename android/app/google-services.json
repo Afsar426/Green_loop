@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "564962304677",
+    "project_id": "greenloop-6e9ba",
+    "storage_bucket": "greenloop-6e9ba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:564962304677:android:0dd5954d2659d38d3a234c",
+        "android_client_info": {
+          "package_name": "com.example.green_loop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "564962304677-73e8660jdrh4blq2554n50nd3hn5s06d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByHF6cOioz953DJHGdR1kF6G3WVNwuTwU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "564962304677-73e8660jdrh4blq2554n50nd3hn5s06d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
